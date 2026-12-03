@@ -18,7 +18,7 @@ The `api.json` file updates automatically with each commit, allowing you to requ
 
 ## Contents
 
-- [Operation System](#operation-system)
+- [Operating System](#operating-system)
   - [Cross Platform](#cross-platform)
   - [Windows Only](#windows-only)
   - [GNU/Linux Only](#gnulinux-only)
@@ -29,7 +29,7 @@ The `api.json` file updates automatically with each commit, allowing you to requ
 - [Repository](#repository)
 - [Miscellaneous](#miscellaneous)
 
-## Operation System
+## Operating System
 
 ### Cross Platform
 
@@ -56,7 +56,7 @@ The `api.json` file updates automatically with each commit, allowing you to requ
 - [gbfetch](https://github.com/GabubuAvailable/gbfetch) - Gabubu's fetch (less bloated hehe) forked from sfetch by speediegamer. `Shell`
 - [hayabusa](https://github.com/Notarin/hayabusa) - A daemonized fetch that is fully featured as well as fast. `Rust`
 - [hyfetch](https://github.com/hykilpikonna/hyfetch) - Neofetch with LGBTQ+ pride flags. `Python`
-- [info.sh](https://github.com/bc1bb/info.sh) - Info.sh is a little script that works like screenfetch or neofetch, it show infos. `Shell`
+- [info.sh](https://github.com/bc1bb/info.sh) - Info.sh is a little script that works like screenfetch or neofetch; it shows info. `Shell`
 - [kiwifetch](https://github.com/Bitskiwi/kiwifetch) - A simple system info script like neofetch. `Shell`
 - [kkfetch](https://github.com/kk376/kkfetch) - A fast, lightweight cross-platform system information fetch CLI written in Rust. `Rust`
 - [mfetch](https://github.com/Nighty3098/mfetch) - A simple fetch tool for Linux written in Bash. `Bash`
@@ -87,7 +87,7 @@ The `api.json` file updates automatically with each commit, allowing you to requ
 - [strlx](https://github.com/stx3plus1/strlx) - A minimal and fast system resource viewer in C. `C`
 - [sxl](https://github.com/stx3plus1/sxl) - Minimal system information program. `C`
 - [sysfex](https://github.com/mehedirm6244/sysfex) - Another system information tool written in C++. `C++`
-- [terminal-widgets](https://github.com/imegeek/terminal-widgets) - Shows system information as tiny widgets on terminal screen. `Python`.
+- [terminal-widgets](https://github.com/imegeek/terminal-widgets) - Shows system information as tiny widgets on terminal screen. `Python`
 - [tfetch](https://github.com/EndOfLine-py/tfetch) - Tree view like fetch. `Python`
 - [tinyscreen](https://github.com/pbkangafoo/tinyscreen) - Lightweight clone of screenfetch. `Python`
 - [tuatara](https://github.com/q60/tuatara) - Ziggidy \*nix system info fetcher targeting speed and concepts of disfetch. `Zig`
@@ -146,7 +146,7 @@ The `api.json` file updates automatically with each commit, allowing you to requ
 ### Other
 
 - [3dfetch](https://github.com/aliceinpalth/3dfetch) - Displays various information about your Nintendo 3DS in pretty colors. `Lua`
-- [neofetch68k](https://www.cemetech.net/downloads/files/2664/x3443) - Neofetch clone for TI calculators that run the Advanced Mathematics Software OS. `Unkown`
+- [neofetch68k](https://www.cemetech.net/downloads/files/2664/x3443) - Neofetch clone for TI calculators that run the Advanced Mathematics Software OS. `Unknown`
 
 ## Hardware
 
@@ -182,6 +182,6 @@ The `api.json` file updates automatically with each commit, allowing you to requ
 - [qrcodefetch](https://codeberg.org/ldm/qrcodefetch) - Qrcode fetch bash script. `Shell`
 - [richweather](https://github.com/Rizen54/richweather) - A customizable beautiful and colorful weather fetch utility accessible with pin codes or city names. `Python`
 - [songfetch](https://github.com/ekrlstd/songfetch) - A Linux CLI tool, very similar to neofetch, that displays current song information in the terminal. `Python`
-- [webfetch](https://github.com/ensomnatt/webfetch) - Webfetch is a program that displays your system information on the web, running as a systemd unit. `Go` 
+- [webfetch](https://github.com/ensomnatt/webfetch) - Webfetch is a program that displays your system information on the web, running as a systemd unit. `Go`
 - [wfetch](https://github.com/igormako/wfetch) - A small (~100 lines of code) terminal weather fetch tool written in Python. `Python`
 - [xfcfet](https://github.com/xfcisco/xfcfet) - My own version of neofetch that includes sys info, spotify info, and ascii picture. `Python`
